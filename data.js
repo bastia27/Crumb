@@ -639,13 +639,13 @@ ALIMENTI_BASE.push(
   _A('yogurt-cocco', 'Yogurt vegetale al cocco', ['yogurt al cocco', 'yogurt di cocco', 'yogurt vegetale cocco'], 100, 0.8, 8.5, 0.5, 20, 125, ['grasso', 'processato'], { vasetto: 125, pezzo: 125 }),
   _A('kefir-magro', 'Kefir magro', ['kefir magro', 'kefir 0', 'kefir scremato', 'kefir light'], 38, 3.5, 4, 0, 40, 200, ['latticino'], { bicchiere: 200, bottiglia: 500 }),
   _A('kefir-frutta', 'Kefir alla frutta', ['kefir alla frutta', 'kefir fragola', 'kefir frutti di bosco', 'kefir alla pesca'], 75, 3, 12, 0.2, 40, 200, ['latticino', 'processato'], { bicchiere: 200, bottiglia: 500 }),
-  // Milk Kefir Colato 0% grassi vaniglia, senza lattosio: valori stimati (la foto non mostrava la tabella).
-  _A('kefir-colato-vaniglia', 'Kefir Colato 0% vaniglia (Milk, senza lattosio)', ['kefir colato', 'kefir colato vaniglia', 'kefir colato alla vaniglia', 'milk kefir colato', 'milk kefir colato vaniglia', 'milk kefir', 'kefir colato 0', 'kefir colato 0%', 'kefir milk vaniglia'], 70, 9, 8.5, 0, 45, 150, ['latticino', 'processato'], { vasetto: 150, pezzo: 150 }),
+  // Milk Kefir Colato 0% grassi vaniglia, senza lattosio: valori dall'etichetta (per 100 g: grassi <0,5, saturi 0,1, zuccheri 8,0, sale 0,10).
+  _A('kefir-colato-vaniglia', 'Kefir Colato 0% vaniglia (Milk, senza lattosio)', ['kefir colato', 'kefir colato vaniglia', 'kefir colato alla vaniglia', 'milk kefir colato', 'milk kefir colato vaniglia', 'milk kefir', 'kefir colato 0', 'kefir colato 0%', 'kefir milk vaniglia'], 75, 9.9, 8.4, 0, 40, 150, ['latticino', 'processato'], { vasetto: 150, pezzo: 150 }),
   _A('kefir-acqua', "Kefir d'acqua", ['kefir d acqua', 'kefir di acqua', 'water kefir'], 20, 0, 5, 0, 5, 250, ['processato'], { bicchiere: 250 }),
   _A('skyr-frutta', 'Skyr alla frutta', ['skyr alla frutta', 'skyr fragola', 'skyr frutti di bosco', 'skyr vaniglia', 'skyr alla vaniglia', 'skyr mirtillo'], 80, 8.5, 10.5, 0.3, 50, 150, ['latticino', 'processato'], { vasetto: 150, pezzo: 150 }),
   _A('skyr-da-bere', 'Skyr da bere', ['skyr da bere', 'skyr drink', 'skyr bevibile'], 60, 6.5, 7.5, 0, 50, 300, ['latticino', 'processato'], { bottiglia: 300, pezzo: 300 }),
 );
-for (const id of ['kefir-colato-vaniglia', 'actimel', 'actimel-zero', 'yakult', 'yakult-light', 'activia', 'activia-frutta', 'yogurt-frutta-magro', 'yogurt-soia', 'yogurt-soia-frutta', 'skyr-da-bere']) ALIMENTI_BASE.find((a) => a.id === id).stima = true;
+for (const id of ['actimel', 'actimel-zero', 'yakult', 'yakult-light', 'activia', 'activia-frutta', 'yogurt-frutta-magro', 'yogurt-soia', 'yogurt-soia-frutta', 'skyr-da-bere']) ALIMENTI_BASE.find((a) => a.id === id).stima = true;
 {
   // Nomi di marca sulle voci che c'erano già.
   const add = (id, ...names) => ALIMENTI_BASE.find((a) => a.id === id).alias.push(...names);
