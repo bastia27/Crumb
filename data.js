@@ -619,6 +619,41 @@ ALIMENTI_BASE.push(
 );
 for (const a of ALIMENTI_BASE) if (a.id.startsWith('mb-')) a.stima = true;
 
+// Yogurt, kefir e latti fermentati (valori medi per 100 g; carboidrati TOTALI, poi fibra).
+// Prodotti di marca: valori medi da etichetta, da verificare sulla confezione.
+ALIMENTI_BASE.push(
+  _A('actimel', 'Actimel classico (Danone)', ['actimel', 'actimel classico', 'actimel bianco', 'actimel originale', 'actimel danone'], 75, 2.7, 11.2, 0, 40, 100, ['latticino', 'processato'], { pezzo: 100 }),
+  _A('actimel-zero', 'Actimel 0% (Danone)', ['actimel 0', 'actimel zero', 'actimel 0 grassi', 'actimel senza zuccheri aggiunti', 'actimel light'], 33, 2.9, 4, 0, 40, 100, ['latticino', 'processato'], { pezzo: 100 }),
+  _A('yakult', 'Yakult', ['yakult', 'yakult original', 'yakult classico'], 66, 1.2, 15.4, 0, 20, 65, ['latticino', 'processato'], { pezzo: 65 }),
+  _A('yakult-light', 'Yakult Light', ['yakult light', 'yakult leggero'], 42, 1.3, 10, 0, 20, 65, ['latticino', 'processato'], { pezzo: 65 }),
+  _A('yogurt-magro', 'Yogurt bianco magro', ['yogurt magro', 'yogurt bianco magro', 'yogurt 0', 'yogurt scremato', 'yogurt 0 grassi'], 41, 4.2, 5.7, 0, 50, 125, ['latticino'], { vasetto: 125, pezzo: 125 }),
+  _A('yogurt-frutta', 'Yogurt alla frutta', ['yogurt alla frutta', 'yogurt fragola', 'yogurt alla fragola', 'yogurt ai frutti di bosco', 'yogurt alla pesca', 'yogurt alla banana', 'yogurt ai cereali', 'yogurt al caffe', 'yogurt alla vaniglia'], 95, 3.5, 14.8, 0.3, 50, 125, ['latticino', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('yogurt-frutta-magro', 'Yogurt magro alla frutta', ['yogurt magro alla frutta', 'yogurt 0 alla frutta', 'yogurt light alla frutta', 'yogurt light', 'mullerlight', 'muller light'], 60, 3.8, 9.8, 0.3, 50, 125, ['latticino', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('greco-frutta', 'Yogurt greco alla frutta', ['yogurt greco alla frutta', 'greco alla frutta', 'yogurt greco fragola', 'yogurt greco ai frutti di bosco', 'yogurt greco al miele', 'yogurt greco miele', 'greco al miele'], 95, 7.5, 12.3, 0.3, 40, 150, ['latticino', 'processato'], { vasetto: 150, pezzo: 150 }),
+  _A('activia', 'Activia bianco (Danone)', ['activia', 'activia bianco', 'activia naturale', 'activia danone'], 70, 3.9, 5.6, 0, 50, 125, ['latticino', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('activia-frutta', 'Activia alla frutta (Danone)', ['activia alla frutta', 'activia fragola', 'activia frutti di bosco', 'activia cereali'], 95, 3.5, 13.8, 0.3, 50, 125, ['latticino', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('yogurt-da-bere', 'Yogurt da bere', ['yogurt da bere', 'drink yogurt', 'yogurt liquido', 'latte fermentato'], 70, 3, 11, 0, 50, 200, ['latticino', 'processato'], { bottiglia: 200, pezzo: 200 }),
+  _A('yogurt-capra', 'Yogurt di capra', ['yogurt di capra', 'yogurt capra'], 70, 3.8, 4.5, 0, 50, 125, ['latticino'], { vasetto: 125, pezzo: 125 }),
+  _A('yogurt-soia', 'Yogurt di soia bianco', ['yogurt di soia', 'yogurt soia', 'alpro bianco', 'yogurt vegetale', 'yogurt alpro', 'alpro naturale', 'alpro'], 51, 4, 3.1, 1, 30, 125, ['legume', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('yogurt-soia-frutta', 'Yogurt di soia alla frutta', ['yogurt di soia alla frutta', 'alpro alla frutta', 'yogurt vegetale alla frutta', 'alpro fragola'], 80, 3.5, 12, 1, 30, 125, ['legume', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('yogurt-cocco', 'Yogurt vegetale al cocco', ['yogurt al cocco', 'yogurt di cocco', 'yogurt vegetale cocco'], 100, 0.8, 8.5, 0.5, 20, 125, ['grasso', 'processato'], { vasetto: 125, pezzo: 125 }),
+  _A('kefir-magro', 'Kefir magro', ['kefir magro', 'kefir 0', 'kefir scremato', 'kefir light'], 38, 3.5, 4, 0, 40, 200, ['latticino'], { bicchiere: 200, bottiglia: 500 }),
+  _A('kefir-frutta', 'Kefir alla frutta', ['kefir alla frutta', 'kefir fragola', 'kefir frutti di bosco', 'kefir alla pesca'], 75, 3, 12, 0.2, 40, 200, ['latticino', 'processato'], { bicchiere: 200, bottiglia: 500 }),
+  _A('kefir-acqua', "Kefir d'acqua", ['kefir d acqua', 'kefir di acqua', 'water kefir'], 20, 0, 5, 0, 5, 250, ['processato'], { bicchiere: 250 }),
+  _A('skyr-frutta', 'Skyr alla frutta', ['skyr alla frutta', 'skyr fragola', 'skyr frutti di bosco', 'skyr vaniglia', 'skyr alla vaniglia', 'skyr mirtillo'], 80, 8.5, 10.5, 0.3, 50, 150, ['latticino', 'processato'], { vasetto: 150, pezzo: 150 }),
+  _A('skyr-da-bere', 'Skyr da bere', ['skyr da bere', 'skyr drink', 'skyr bevibile'], 60, 6.5, 7.5, 0, 50, 300, ['latticino', 'processato'], { bottiglia: 300, pezzo: 300 }),
+);
+for (const id of ['actimel', 'actimel-zero', 'yakult', 'yakult-light', 'activia', 'activia-frutta', 'yogurt-frutta-magro', 'yogurt-soia', 'yogurt-soia-frutta', 'skyr-da-bere']) ALIMENTI_BASE.find((a) => a.id === id).stima = true;
+{
+  // Nomi di marca sulle voci che c'erano già.
+  const add = (id, ...names) => ALIMENTI_BASE.find((a) => a.id === id).alias.push(...names);
+  add('greco-0', 'fage 0', 'fage total 0', 'fage 0%');
+  add('yogurt-greco', 'fage 2%', 'fage total 2%');
+  add('greco-intero', 'fage total', 'fage 5%', 'fage total 5%');
+  add('yogurt-proteico', 'yopro', 'yo pro', 'danone yopro');
+  add('kefir', 'kefir intero', 'kefir bianco', 'kefir naturale');
+}
+
 // Formaggi (valori medi per 100 g; carboidrati TOTALI, poi fibra).
 ALIMENTI_BASE.push(
   // Italiani a pasta dura e semidura
@@ -744,6 +779,8 @@ FAMIGLIE.gelato = ['gelato', 'gelato-cioccolato', 'sorbetto', 'cono-gelato', 'gh
 FAMIGLIE.biscotti = ['biscotti', 'cookies', 'amaretti', 'cantucci', 'savoiardi', 'wafer', 'baci-dama'];
 FAMIGLIE.cioccolato = ['fondente', 'fondente-70', 'cioccolato-latte', 'cioccolato-bianco', 'praline'];
 FAMIGLIE.budino = ['budino', 'budino-proteico', 'creme-caramel', 'panna-cotta'];
+FAMIGLIE.yogurt = ['yogurt-greco', 'greco-0', 'yogurt-intero', 'yogurt-magro', 'yogurt-frutta', 'yogurt-frutta-magro', 'greco-frutta', 'skyr', 'yogurt-proteico', 'activia', 'yogurt-soia'];
+FAMIGLIE.kefir = ['kefir', 'kefir-magro', 'kefir-frutta', 'kefir-acqua'];
 FAMIGLIE.brioche = FAMIGLIE.cornetto;
 FAMIGLIE.croissant = FAMIGLIE.cornetto;
 FAMIGLIE.panino = ['pane', 'ciabatta', 'pane-hamburger', 'panino-latte', 'pane-integrale', 'pane-tipo1'];
