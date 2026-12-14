@@ -667,6 +667,8 @@ ALIMENTI_BASE.push(
   _A('findus-zuppa-legumi', 'Zuppa di legumi (Findus)', ['zuppa di legumi findus', 'zuppa legumi findus', 'findus zuppa di legumi', 'zuppa di legumi surgelata'], 65, 4, 12.5, 4, 240, 300, ['legume', 'processato']),
   _A('findus-zuppa-cereali', 'Zuppa di legumi e cereali (Findus)', ['zuppa di legumi e cereali findus', 'zuppa legumi e cereali', 'zuppa di farro findus', 'zuppa farro e legumi findus', 'zuppa di orzo findus', 'zuppa di cereali findus'], 70, 3.5, 14, 3.5, 240, 300, ['legume', 'cereale', 'processato']),
   _A('findus-zuppa-contadina', 'Zuppa contadina (Findus)', ['zuppa contadina findus', 'zuppa del contadino', 'zuppa contadina', 'zuppa rustica findus', 'zuppa toscana findus'], 55, 2.5, 10, 2.5, 240, 300, ['verdura', 'legume', 'processato']),
+  // Le Zuppe del Casale Tradizionale: legumi, farro, avena integrale, olio EVO, senza sale aggiunto. Valori stimati.
+  _A('findus-casale-tradizionale', 'Zuppa del Casale Tradizionale (Findus)', ['zuppa del casale', 'zuppe del casale', 'zuppa del casale tradizionale', 'le zuppe del casale', 'zuppa tradizionale findus', 'zuppa casale findus', 'findus casale', 'zuppa con avena integrale'], 70, 3.5, 12.5, 3.5, 30, 300, ['legume', 'cereale', 'processato'], { confezione: 600 }),
   _A('findus-vellutata', 'Vellutata di verdure (Findus)', ['vellutata findus', 'vellutata di verdure findus', 'vellutata di zucca findus', 'vellutata surgelata', 'findus vellutata'], 45, 1, 7.5, 1.5, 240, 300, ['verdura', 'processato']),
 );
 for (const a of ALIMENTI_BASE) if (a.id.startsWith('misura-') || a.id.startsWith('findus-')) a.stima = true;
@@ -800,7 +802,7 @@ FAMIGLIE.yogurt = ['yogurt-greco', 'greco-0', 'yogurt-intero', 'yogurt-magro', '
 FAMIGLIE.kefir = ['kefir', 'kefir-colato-vaniglia', 'kefir-magro', 'kefir-frutta', 'kefir-acqua'];
 FAMIGLIE.misura = ['misura-cracker-integrali', 'misura-cracker-fibrextra', 'misura-cracker-farro', 'misura-cracker-sg'];
 FAMIGLIE['cracker misura'] = FAMIGLIE.misura;
-FAMIGLIE.findus = ['findus-minestrone', 'findus-minestrone-verdure', 'findus-zuppa-legumi', 'findus-zuppa-cereali', 'findus-zuppa-contadina', 'findus-vellutata'];
+FAMIGLIE.findus = ['findus-casale-tradizionale', 'findus-minestrone', 'findus-minestrone-verdure', 'findus-zuppa-legumi', 'findus-zuppa-cereali', 'findus-zuppa-contadina', 'findus-vellutata'];
 FAMIGLIE['zuppa findus'] = FAMIGLIE.findus;
 FAMIGLIE['zuppe findus'] = FAMIGLIE.findus;
 FAMIGLIE.brioche = FAMIGLIE.cornetto;
