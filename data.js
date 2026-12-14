@@ -667,11 +667,11 @@ ALIMENTI_BASE.push(
   _A('findus-zuppa-legumi', 'Zuppa di legumi (Findus)', ['zuppa di legumi findus', 'zuppa legumi findus', 'findus zuppa di legumi', 'zuppa di legumi surgelata'], 65, 4, 12.5, 4, 240, 300, ['legume', 'processato']),
   _A('findus-zuppa-cereali', 'Zuppa di legumi e cereali (Findus)', ['zuppa di legumi e cereali findus', 'zuppa legumi e cereali', 'zuppa di farro findus', 'zuppa farro e legumi findus', 'zuppa di orzo findus', 'zuppa di cereali findus'], 70, 3.5, 14, 3.5, 240, 300, ['legume', 'cereale', 'processato']),
   _A('findus-zuppa-contadina', 'Zuppa contadina (Findus)', ['zuppa contadina findus', 'zuppa del contadino', 'zuppa contadina', 'zuppa rustica findus', 'zuppa toscana findus'], 55, 2.5, 10, 2.5, 240, 300, ['verdura', 'legume', 'processato']),
-  // Le Zuppe del Casale Tradizionale: legumi, farro, avena integrale, olio EVO, senza sale aggiunto. Valori stimati.
-  _A('findus-casale-tradizionale', 'Zuppa del Casale Tradizionale (Findus)', ['zuppa del casale', 'zuppe del casale', 'zuppa del casale tradizionale', 'le zuppe del casale', 'zuppa tradizionale findus', 'zuppa casale findus', 'findus casale', 'zuppa con avena integrale'], 70, 3.5, 12.5, 3.5, 30, 300, ['legume', 'cereale', 'processato'], { confezione: 600 }),
+  // Le Zuppe del Casale Tradizionale: valori dall'etichetta (per 100 g: grassi 1,5, saturi 0,2, zuccheri 1,6, sale 0,09). Porzione 245 g, busta 2 porzioni.
+  _A('findus-casale-tradizionale', 'Zuppa del Casale Tradizionale (Findus)', ['zuppa del casale', 'zuppe del casale', 'zuppa del casale tradizionale', 'le zuppe del casale', 'zuppa tradizionale findus', 'zuppa casale findus', 'findus casale', 'zuppa con avena integrale'], 97, 4.1, 18.2, 3.2, 36, 245, ['legume', 'cereale', 'processato'], { confezione: 490 }),
   _A('findus-vellutata', 'Vellutata di verdure (Findus)', ['vellutata findus', 'vellutata di verdure findus', 'vellutata di zucca findus', 'vellutata surgelata', 'findus vellutata'], 45, 1, 7.5, 1.5, 240, 300, ['verdura', 'processato']),
 );
-for (const a of ALIMENTI_BASE) if (a.id.startsWith('misura-') || a.id.startsWith('findus-')) a.stima = true;
+for (const a of ALIMENTI_BASE) if ((a.id.startsWith('misura-') || a.id.startsWith('findus-')) && a.id !== 'findus-casale-tradizionale') a.stima = true;
 
 // Formaggi (valori medi per 100 g; carboidrati TOTALI, poi fibra).
 ALIMENTI_BASE.push(
