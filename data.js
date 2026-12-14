@@ -656,6 +656,21 @@ for (const id of ['actimel', 'actimel-zero', 'yakult', 'yakult-light', 'activia'
   add('kefir', 'kefir intero', 'kefir bianco', 'kefir naturale');
 }
 
+// Misura (Colussi) cracker e zuppe surgelate Findus: valori medi da etichetta, da verificare sulla confezione.
+ALIMENTI_BASE.push(
+  _A('misura-cracker-integrali', 'Cracker Integrali (Misura)', ['cracker misura', 'crackers misura', 'misura cracker', 'cracker integrali misura', 'misura integrali', 'cracker integrali', 'crackers integrali'], 420, 11, 71, 9, 640, 30, ['cereale', 'processato'], { confezione: 30 }),
+  _A('misura-cracker-fibrextra', 'Cracker Fibrextra (Misura)', ['cracker fibrextra', 'misura fibrextra', 'fibrextra', 'cracker misura fibrextra', 'cracker ricchi di fibre'], 395, 13, 67, 15, 600, 30, ['cereale', 'processato'], { confezione: 30 }),
+  _A('misura-cracker-farro', 'Cracker Natura Ricca farro e semi (Misura)', ['cracker natura ricca', 'misura natura ricca', 'cracker farro misura', 'cracker al farro', 'cracker farro e semi', 'cracker con semi misura'], 440, 12, 68, 8, 600, 30, ['cereale', 'processato'], { confezione: 30 }),
+  _A('misura-cracker-sg', 'Cracker Senza Glutine (Misura)', ['cracker senza glutine misura', 'misura senza glutine', 'cracker senza glutine'], 450, 6, 73, 3, 720, 30, ['cereale', 'processato'], { confezione: 30 }),
+  _A('findus-minestrone', 'Minestrone Tradizione (Findus)', ['minestrone findus', 'findus minestrone', 'minestrone tradizione', 'minestrone tradizione findus', 'minestrone surgelato'], 37, 1.7, 7.3, 1.8, 240, 300, ['verdura', 'legume', 'processato']),
+  _A('findus-minestrone-verdure', 'Minestrone di sole verdure (Findus)', ['minestrone di verdure findus', 'minestrone tante verdure', 'minestrone di sole verdure', 'minestrone leggero findus', 'minestrone verdure findus'], 30, 1.5, 6, 2, 200, 300, ['verdura', 'processato']),
+  _A('findus-zuppa-legumi', 'Zuppa di legumi (Findus)', ['zuppa di legumi findus', 'zuppa legumi findus', 'findus zuppa di legumi', 'zuppa di legumi surgelata'], 65, 4, 12.5, 4, 240, 300, ['legume', 'processato']),
+  _A('findus-zuppa-cereali', 'Zuppa di legumi e cereali (Findus)', ['zuppa di legumi e cereali findus', 'zuppa legumi e cereali', 'zuppa di farro findus', 'zuppa farro e legumi findus', 'zuppa di orzo findus', 'zuppa di cereali findus'], 70, 3.5, 14, 3.5, 240, 300, ['legume', 'cereale', 'processato']),
+  _A('findus-zuppa-contadina', 'Zuppa contadina (Findus)', ['zuppa contadina findus', 'zuppa del contadino', 'zuppa contadina', 'zuppa rustica findus', 'zuppa toscana findus'], 55, 2.5, 10, 2.5, 240, 300, ['verdura', 'legume', 'processato']),
+  _A('findus-vellutata', 'Vellutata di verdure (Findus)', ['vellutata findus', 'vellutata di verdure findus', 'vellutata di zucca findus', 'vellutata surgelata', 'findus vellutata'], 45, 1, 7.5, 1.5, 240, 300, ['verdura', 'processato']),
+);
+for (const a of ALIMENTI_BASE) if (a.id.startsWith('misura-') || a.id.startsWith('findus-')) a.stima = true;
+
 // Formaggi (valori medi per 100 g; carboidrati TOTALI, poi fibra).
 ALIMENTI_BASE.push(
   // Italiani a pasta dura e semidura
@@ -783,6 +798,11 @@ FAMIGLIE.cioccolato = ['fondente', 'fondente-70', 'cioccolato-latte', 'cioccolat
 FAMIGLIE.budino = ['budino', 'budino-proteico', 'creme-caramel', 'panna-cotta'];
 FAMIGLIE.yogurt = ['yogurt-greco', 'greco-0', 'yogurt-intero', 'yogurt-magro', 'yogurt-frutta', 'yogurt-frutta-magro', 'greco-frutta', 'skyr', 'yogurt-proteico', 'activia', 'yogurt-soia'];
 FAMIGLIE.kefir = ['kefir', 'kefir-colato-vaniglia', 'kefir-magro', 'kefir-frutta', 'kefir-acqua'];
+FAMIGLIE.misura = ['misura-cracker-integrali', 'misura-cracker-fibrextra', 'misura-cracker-farro', 'misura-cracker-sg'];
+FAMIGLIE['cracker misura'] = FAMIGLIE.misura;
+FAMIGLIE.findus = ['findus-minestrone', 'findus-minestrone-verdure', 'findus-zuppa-legumi', 'findus-zuppa-cereali', 'findus-zuppa-contadina', 'findus-vellutata'];
+FAMIGLIE['zuppa findus'] = FAMIGLIE.findus;
+FAMIGLIE['zuppe findus'] = FAMIGLIE.findus;
 FAMIGLIE.brioche = FAMIGLIE.cornetto;
 FAMIGLIE.croissant = FAMIGLIE.cornetto;
 FAMIGLIE.panino = ['pane', 'ciabatta', 'pane-hamburger', 'panino-latte', 'pane-integrale', 'pane-tipo1'];
